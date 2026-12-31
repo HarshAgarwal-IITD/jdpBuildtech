@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jdpbuildtech.com/sitemap.xml
